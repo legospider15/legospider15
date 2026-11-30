@@ -23,3 +23,10 @@ I like:
 Things I find just OK:
  - JavsScript
  - C++
+
+Things I don't like:
+ - C
+ - qu (It can be replaced with kw)
+ - x (It can be replaced with ks)
+ - Base 10 (Base 12 is better)
+ - AI
