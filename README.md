@@ -16,8 +16,8 @@ I'm just some dude who likes programming. I have built:
  - At least 2 video games with python
 
 I like:
- - CSS & HTML
  - Python
+ - HTML & CSS
  - video games
 
 Things I find just OK:
